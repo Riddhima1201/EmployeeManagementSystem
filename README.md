@@ -204,6 +204,6 @@ Password: emp123
 
 # 👨‍💻 Author
 
-**Yash Vora**
+**Riddhima Jaiswal**
 
 Advanced Java Semester Project
